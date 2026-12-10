@@ -11,7 +11,19 @@
 The analysis provided here takes publicly available data for cross-kingdom codon usage data from the UC Irvine Machine Learning Repository (DOI: 10.24432/C5KP6B).
 The aim of this short analysis is to determine if a machine learning model has sufficient data from codon usage to be able to distinguish bacterial, viral and phage genomes.
 
+Running `bin/SVM_codon_usage.ipynb` will:
+1. Subset the data to bacteria (bct), phage (phg) and virus (vrl), clean it, and randomly sample 220 genomes per class (`random_state=6576`).
+2. Plot a PCA of codon usage for all three classes.
+3. Train an RBF-kernel SVM on an 80/20 stratified train/test split.
+4. Run a hyperparameter search for sigma and C to optimise the model.
+5. Print the following Model Information:
+   - Overall accuracy: **87.9%**
+   - Macro ROC AUC (one-vs-rest): **96.6%**
+   - A classification report (F1: bct 0.80, phg 0.85, vrl 0.98)
+6. Save a two-panel figure (A: PCA with misclassified genomes circled; B: confusion matrix) to `results/svm_codon_usage.png`.
 
+>![NOTE]
+> `results/svm_codon_usage.png` will be generated through running `bin/SVM_codon_usage.ipynb`.
 
 <h2>Installation & Initialisation</h2>
 
