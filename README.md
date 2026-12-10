@@ -22,12 +22,12 @@ Running `bin/SVM_codon_usage.ipynb` will:
    - A classification report (F1: bct 0.80, phg 0.85, vrl 0.98)
 6. Save a two-panel figure (A: PCA with misclassified genomes circled; B: confusion matrix) to `results/svm_codon_usage.png`.
 
->![NOTE]
+>[!NOTE]
 > `results/svm_codon_usage.png` will be generated through running `bin/SVM_codon_usage.ipynb`.
 
 <h2>Installation & Initialisation</h2>
 
->\[!IMPORTANT]
+>[!IMPORTANT]
 > `bin/SVM_codon_usage.ipynb` is a Jupyter Notebook written in Python v.3.14.2 via VSCode v.1.418. This may cause issues if trying to open in other software.
 
 Both script and data can be found within this repository. Install a copy using:
