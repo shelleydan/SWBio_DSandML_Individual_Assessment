@@ -1,4 +1,4 @@
-<h1>Application of Machine Learning to distinguish bacteria, viral and phage genomes based on codon usage.</h1>
+<h1>Application of Machine Learning to distinguish bacterial, viral and phage genomes based on codon usage.</h1>
 
 
 
@@ -15,11 +15,11 @@ Running `bin/SVM_codon_usage.ipynb` will:
 1. Subset the data to bacteria (bct), phage (phg) and virus (vrl), clean it, and randomly sample 220 genomes per class (`random_state=6576`).
 2. Plot a PCA of codon usage for all three classes.
 3. Train an RBF-kernel SVM on an 80/20 stratified train/test split.
-4. Run a hyperparameter search for sigma and C to optimise the model.
+4. Run a hyperparameter search for sigma (0.10) and C (31.6) to optimise the model.
 5. Print the following Model Information:
-   - Overall accuracy: **87.9%**
-   - Macro ROC AUC (one-vs-rest): **96.6%**
-   - A classification report (F1: bct 0.80, phg 0.85, vrl 0.98)
+   - Overall accuracy,
+   - Macro ROC AUC (one-vs-rest),
+   - A classification report,
 6. Save a two-panel figure (A: PCA with misclassified genomes circled; B: confusion matrix) to `results/svm_codon_usage.png`.
 
 >[!NOTE]
@@ -39,7 +39,7 @@ git clone https://github.com/shelleydan/SWBio_DSandML_Individual_Assessment.git
 Open the folder as a working directory, paths provided for saving outputs are relative (e.g. `'../results/example.png'`). All aspects of running the analysis are given within `bin/SVM_codon_usage.ipynb`. Versions and dependencies used can be found below. Install dependencies as provided in `bin/SVM_codon_usage.ipynb` or as follows:
 
 ```
-pip -q install pathlib pandas matplotlib scikit-learn shap
+pip -q install pathlib numpy pandas matplotlib scikit-learn
 ```
 
 The data used in this analysis can be found publicly available on the UC Irvine Machine Learning Repository under DOI:10.24432/C5KP6B, this dataset was deposited by Hallee and Khomtchouk, 2023. A copy of this data can be found within `data/codon_usage.csv` and can be read in using the following:
@@ -61,7 +61,12 @@ All data processing and analysis can then be followed in `bin/SVM_codon_usage.ip
   <tr>
     <td>Pandas</td>
     <td>3.1.1</td>
-    <td><a href=https://doi.org/10.5281/zenodo.3509134>The Pandas Dev Team., 2020</a></td>
+    <td><a href=https://doi.org/10.5281/zenodo.3509134>The Pandas Dev Team, 2020</a></td>
+  </tr>
+  <tr>
+    <td>Numpy</td>
+    <td>2.5.4</td>
+    <td><a href=https://doi.org/10.1038/s41586-020-2649-2>Harris et al., 2020</a></td>
   </tr>
   <tr>
     <td>Scikit-learn</td>
@@ -71,7 +76,7 @@ All data processing and analysis can then be followed in `bin/SVM_codon_usage.ip
   <tr>
     <td>Matplotlib</td>
     <td>3.11.2</td>
-    <td><a href=https://doi.org/10.1109/MCSE.2007.55>Hunter 2007</a></td>
+    <td><a href=https://doi.org/10.1109/MCSE.2007.55>Hunter, 2007</a></td>
   </tr>
 </table>
 
@@ -85,7 +90,7 @@ jupyter_core        5.9.1
 jupyterlab          4.6.6
 notebook            7.6.5
 -----
-Python 3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) \[MSC v.1944 64 bit (AMD64)]
+Python 3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]
 Windows-11-10.0.26300-SP0
 ```
 
