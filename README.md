@@ -16,7 +16,7 @@ The aim of this short analysis is to determine if a machine learning model has s
 <h2>Installation & Initialisation</h2>
 
 >\[!IMPORTANT]
-> `bin/SVM_codon_usage.ipynb` is a Jupyter Notebook written in Python v.3.14.7 via VSCode v.1.418. This may cause issues if trying to open in other software.
+> `bin/SVM_codon_usage.ipynb` is a Jupyter Notebook written in Python v.3.14.2 via VSCode v.1.418. This may cause issues if trying to open in other software.
 
 Both script and data can be found within this repository. Install a copy using:
 
